@@ -1,1 +1,3 @@
-Welcome to the juku wiki!
+- lang
+  - [javascript](./javascript)
+  - [scala](./scala)
