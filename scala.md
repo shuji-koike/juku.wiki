@@ -13,9 +13,6 @@
   - companion object
   - trait
   - abstract class
-- type system
-  - implicit
-  - type classes
 - tuple
 - option
 - either
@@ -26,3 +23,7 @@
   - map
   - mutable collection
 - future
+- type system
+  - generics
+  - implicit
+  - type classes
