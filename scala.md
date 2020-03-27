@@ -8,3 +8,4 @@
 - type class
 - option
 - seq
+- future
