@@ -15,7 +15,7 @@
   - abstract class
 - type system
   - implicit
-  - type class
+  - type classes
 - tuple
 - option
 - either
