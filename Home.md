@@ -1,3 +1,3 @@
 - lang
-  - [javascript](./https://github.com/shuji-koike/juku/wiki/javascript)
-  - [scala](./https://github.com/shuji-koike/juku/wiki/scala)
+  - [javascript](https://github.com/shuji-koike/juku/wiki/javascript)
+  - [scala](https://github.com/shuji-koike/juku/wiki/scala)
