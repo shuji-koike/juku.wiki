@@ -1,12 +1,25 @@
 # index
 
-- case class
-- companion object
-- trait
-- abstract class
-- implicit
-- type class
+- grammar
+  - for
+  - match
+  - def
+  - underscore
+- class
+  - case class
+  - companion object
+  - trait
+  - abstract class
+- type system
+  - implicit
+  - type class
+- tuple
 - option
-- seq
 - either
+- collection
+  - seq
+  - set
+  - array
+  - map
+  - mutable collection
 - future
