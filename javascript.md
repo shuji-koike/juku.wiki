@@ -5,7 +5,19 @@
 - プリミティブ
 - 第一級関数
 - 参照透過性と副作用
-
+- es6+
+  - let, const
+  - class
+  - arrow function
+  - [destructuring assignment](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
+  - [enhanced object literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Enhanced_Object_literals)
+  - spread operator
+  - default, rest parameter
+  - template strings
+  - import, export
+  - promise
+  - async, await
+  - map, set
 # links
 
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript
