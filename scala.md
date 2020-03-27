@@ -4,8 +4,8 @@
   - if
   - for
   - match
+  - val
   - def
-  - return
   - currying
   - underscore
 - class
