@@ -6,6 +6,7 @@
   - match
   - def
   - return
+  - currying
   - underscore
 - class
   - case class
