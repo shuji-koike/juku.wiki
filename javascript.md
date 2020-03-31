@@ -5,6 +5,8 @@
   - リテラル
   - プリミティブ
   - 第一級関数
+  - bind, apply, call
+  - prototype
 - es6+
   - let, const
   - class
