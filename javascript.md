@@ -20,6 +20,7 @@
   - promise
   - async, await
   - map, set
+  - optional chaining (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
 # links
 
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript
